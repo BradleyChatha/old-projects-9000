@@ -1,0 +1,199 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:Pipeline="Microsoft.Xna.Framework.Content.Pipeline">
+  <Asset Type="Pipeline:BuildItemCollection">
+    <Item>
+      <Source>Debug.spritefont</Source>
+      <Name>Debug</Name>
+      <Importer>FontDescriptionImporter</Importer>
+      <Processor>FontDescriptionProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Debug.xnb</Output>
+      <Time>2013-08-26T18:36:06+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Large.spritefont</Source>
+      <Name>Large</Name>
+      <Importer>FontDescriptionImporter</Importer>
+      <Processor>FontDescriptionProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Large.xnb</Output>
+      <Time>2013-08-26T19:16:58+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Wall.png</Source>
+      <Name>Wall</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Wall.xnb</Output>
+      <Time>2013-07-11T13:59:42+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Player.png</Source>
+      <Name>Player</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Player.xnb</Output>
+      <Time>2013-07-11T14:18:10+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Spike.png</Source>
+      <Name>Spike</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Spike.xnb</Output>
+      <Time>2013-07-22T19:56:58+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Gem.png</Source>
+      <Name>Gem</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Gem.xnb</Output>
+      <Time>2013-07-27T16:11:16+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Key.png</Source>
+      <Name>Key</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Key.xnb</Output>
+      <Time>2013-07-31T19:42:10+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Door.png</Source>
+      <Name>Door</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Door.xnb</Output>
+      <Time>2013-07-31T19:44:44+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Multi\ProjectileUp.png</Source>
+      <Name>Multi\ProjectileUp</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Multi\ProjectileUp.xnb</Output>
+      <Time>2013-08-25T20:01:32+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Multi\ShooterUp.png</Source>
+      <Name>Multi\ShooterUp</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Multi\ShooterUp.xnb</Output>
+      <Time>2013-08-26T14:24:22+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Multi\ProjectileDown.png</Source>
+      <Name>Multi\ProjectileDown</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Multi\ProjectileDown.xnb</Output>
+      <Time>2013-08-26T14:28:02+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Multi\ProjectileLeft.png</Source>
+      <Name>Multi\ProjectileLeft</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Multi\ProjectileLeft.xnb</Output>
+      <Time>2013-08-26T14:28:14+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Multi\ProjectileRight.png</Source>
+      <Name>Multi\ProjectileRight</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Multi\ProjectileRight.xnb</Output>
+      <Time>2013-08-26T14:27:36+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Multi\ShooterDown.png</Source>
+      <Name>Multi\ShooterDown</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Multi\ShooterDown.xnb</Output>
+      <Time>2013-08-26T14:26:24+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Multi\ShooterLeft.png</Source>
+      <Name>Multi\ShooterLeft</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Multi\ShooterLeft.xnb</Output>
+      <Time>2013-08-26T14:26:44+01:00</Time>
+    </Item>
+    <Item>
+      <Source>Multi\ShooterRight.png</Source>
+      <Name>Multi\ShooterRight</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\Multi\ShooterRight.xnb</Output>
+      <Time>2013-08-26T14:25:42+01:00</Time>
+    </Item>
+    <Item>
+      <Source>BGMusic.wav</Source>
+      <Name>BGMusic</Name>
+      <Importer>WavImporter</Importer>
+      <Processor>SoundEffectProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\BGMusic.xnb</Output>
+      <Time>2013-07-11T17:58:34+01:00</Time>
+    </Item>
+    <BuildSuccessful>true</BuildSuccessful>
+    <Settings>
+      <TargetPlatform>Windows</TargetPlatform>
+      <TargetProfile>Reach</TargetProfile>
+      <BuildConfiguration>Debug</BuildConfiguration>
+      <CompressContent>false</CompressContent>
+      <RootDirectory>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-PlatformerContent\</RootDirectory>
+      <LoggerRootDirectory>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\</LoggerRootDirectory>
+      <IntermediateDirectory>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-PlatformerContent\obj\x86\Debug\</IntermediateDirectory>
+      <OutputDirectory>G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Debug\Content\</OutputDirectory>
+    </Settings>
+    <Assemblies>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.XImporter.dll</Key>
+        <Value>2010-08-23T13:41:18+01:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.VideoImporters.dll</Key>
+        <Value>2010-08-23T13:41:18+01:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.TextureImporter.dll</Key>
+        <Value>2010-08-23T13:41:18+01:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.FBXImporter.dll</Key>
+        <Value>2010-08-23T13:41:18+01:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.EffectImporter.dll</Key>
+        <Value>2010-08-23T13:41:18+01:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.AudioImporters.dll</Key>
+        <Value>2010-08-23T13:41:18+01:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Windows\Microsoft.Net\assembly\GAC_32\Microsoft.Xna.Framework.Content.Pipeline\v4.0_4.0.0.0__842cf8be1de50553\Microsoft.Xna.Framework.Content.Pipeline.dll</Key>
+        <Value>2012-01-01T00:02:18.3781163+00:00</Value>
+      </Assembly>
+    </Assemblies>
+  </Asset>
+</XnaContent>

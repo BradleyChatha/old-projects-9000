@@ -1,0 +1,1 @@
+G:\Programming\C#\Game Dev\XNA\JArena\GUI_Maker_Alpha_Beta_Moo\GUI_Maker_Alpha_Beta_MooContent\obj\x86\Debug\GUI_Maker_Alpha_Beta_MooContent.contentprojResolveAssemblyReference.cache

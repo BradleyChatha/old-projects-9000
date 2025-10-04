@@ -1,0 +1,7 @@
+G:\Programming\C#\Game Dev\SDL\Poison Rain port\Poison Rain port\bin\Debug\SDL Test.exe.config
+G:\Programming\C#\Game Dev\SDL\Poison Rain port\Poison Rain port\bin\Debug\SDL.dll
+G:\Programming\C#\Game Dev\SDL\Poison Rain port\Poison Rain port\bin\Debug\SDL Test.exe
+G:\Programming\C#\Game Dev\SDL\Poison Rain port\Poison Rain port\bin\Debug\SDL Test.pdb
+G:\Programming\C#\Game Dev\SDL\Poison Rain port\Poison Rain port\obj\Debug\Poison Rain port.csprojResolveAssemblyReference.cache
+G:\Programming\C#\Game Dev\SDL\Poison Rain port\Poison Rain port\obj\Debug\SDL Test.exe
+G:\Programming\C#\Game Dev\SDL\Poison Rain port\Poison Rain port\obj\Debug\SDL Test.pdb

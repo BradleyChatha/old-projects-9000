@@ -1,0 +1,6 @@
+G:\Programming\C#\Tools\BTJ_JASM\BTJ_JASM\bin\Debug\BTJ_JASM.exe.config
+G:\Programming\C#\Tools\BTJ_JASM\BTJ_JASM\bin\Debug\BTJ_JASM.exe
+G:\Programming\C#\Tools\BTJ_JASM\BTJ_JASM\bin\Debug\BTJ_JASM.pdb
+G:\Programming\C#\Tools\BTJ_JASM\BTJ_JASM\obj\Debug\BTJ_JASM.csprojResolveAssemblyReference.cache
+G:\Programming\C#\Tools\BTJ_JASM\BTJ_JASM\obj\Debug\BTJ_JASM.exe
+G:\Programming\C#\Tools\BTJ_JASM\BTJ_JASM\obj\Debug\BTJ_JASM.pdb

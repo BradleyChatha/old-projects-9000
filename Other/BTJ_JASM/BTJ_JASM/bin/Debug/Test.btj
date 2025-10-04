@@ -1,0 +1,48 @@
+var : string &Answer = "NULL"
+
+var : int $LoopVar = 0
+var : int $Mod = 0
+var : int $Sum = 0
+
+method : Test
+	output "Do you like soup: "
+	input : &Answer
+
+	if : &Answer == "Yes"
+		output "HOW DARE YOU! GUMI WILL SMITE YOU WITH ALL HER WRATH!"
+	endif :
+
+	if : &Answer != "Yes"
+		output "Good... Good. Gumi spares you... FOR NOW!"
+	endif :
+endmethod :
+
+method : Loop
+	while : $LoopVar != 1000
+		maths : $LoopVar + 1 $LoopVar
+		
+		output $LoopVar
+		output "\n"
+	endwhile :
+endmethod :
+
+method : Euler_1
+	while : $LoopVar != 1000
+		maths : $LoopVar + 1 $LoopVar
+		
+		maths : $LoopVar % 3 $Mod
+		if : $Mod == 0
+			maths : $Sum + $LoopVar
+		endif :
+		
+		maths : $LoopVar % 5 $Mod
+		if : $Mod == 0
+			maths : $Sum + $LoopVar
+		endif :
+	endwhile :
+	
+	output : "The Sum is: "
+	output : $Sum
+endmethod :
+
+call : Euler_1

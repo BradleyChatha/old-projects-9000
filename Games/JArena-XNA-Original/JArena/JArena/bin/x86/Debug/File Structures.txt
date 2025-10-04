@@ -1,0 +1,20 @@
+﻿{
+	.M File structure
+
+	[File_Path] | [Key]
+}
+
+{
+	.LK File structure
+
+	[LK Entries]
+		| [Key] [Start of data position]
+}
+
+{
+	.STR File structure
+	
+	(Infinite amount of Entries)
+	[STR Entry]
+		| [Amount of bytes to read] [Bytes]
+}

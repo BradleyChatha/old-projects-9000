@@ -1,0 +1,4 @@
+Content\Sprites\Player.xnb
+Content\Sprites\Rain.xnb
+Content\Backgrounds\Background.xnb
+Content\Font.xnb

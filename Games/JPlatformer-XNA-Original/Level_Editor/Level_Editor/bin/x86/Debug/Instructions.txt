@@ -1,0 +1,26 @@
+﻿Note: The tiles snap to a grid so it won't go to directly where you point at
+
+Left Mouse - Places a wall where you're pointing
+Right Mouse - Removes whatever tile your mouse is over
+Left Shift + Left Mouse - Continously Place walls, won't place it over a space that already has a tile
+Left Shift + Right Mouse - Continously Remove Tiles over your mouse
+
+S - Save (File is saved into the same file - Level.dat - Make sure to store that file or rename it before saving a new level)
+L - Loads the Level.dat file
+C - Clears all Tiles
+B - Creates a Border template
+TAB(Hold) - Shows some Debug info
+
+A - Places the Exit
+Middle Mouse - Places the Spawn point
+V - Places a Spike
+G - Places a Gem
+I - Places a Door
+O - Places a Key
+T - Places a Turret
+
+Some tiles have multiple forms, if you hover your mouse over them and Press the key you use to create the tile while holding left shift, it will let you cycle through the forms.
+I.E, Left Shift + G/I/O/T
+
+Keys will only open a door of the same Color.
+If you hover over a turret, you can change it's fire rate by using the Left and Right Arrow Keys.

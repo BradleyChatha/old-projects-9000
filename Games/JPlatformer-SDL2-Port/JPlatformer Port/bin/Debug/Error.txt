@@ -1,0 +1,3 @@
+The type initializer for 'SdlDotNet.Graphics.Video' threw an exception.
+JPlatformer SDL
+  at JPlatformer_Port.Program.Main (System.String[] args) [0x00012] in <2be823048b0a4adb825b96be41ad18e6>:0 

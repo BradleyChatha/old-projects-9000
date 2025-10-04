@@ -1,0 +1,8 @@
+Could not load asset BGMusic! Error: The directory was not found.
+  at Microsoft.Xna.Framework.Content.ContentManager.ReadAsset[T] (System.String assetName, System.Action`1[T] recordDisposableObject) [0x00068] in <a5936af2d95c40b684fec857c6eb3ab1>:0 
+  at Microsoft.Xna.Framework.Content.ContentManager.Load[T] (System.String assetName) [0x00068] in <a5936af2d95c40b684fec857c6eb3ab1>:0 
+  at J_Platformer.Game1..ctor () [0x0005e] in <84cb9224891540c2946914e7965d46e1>:0 
+  at J_Platformer.Program.Main (System.String[] args) [0x00000] in <84cb9224891540c2946914e7965d46e1>:0 
+The directory was not found.
+  at Microsoft.Xna.Framework.Content.ContentManager.OpenStream (System.String assetName) [0x0003a] in <a5936af2d95c40b684fec857c6eb3ab1>:0 
+  at Microsoft.Xna.Framework.Content.ContentManager.ReadAsset[T] (System.String assetName, System.Action`1[T] recordDisposableObject) [0x00030] in <a5936af2d95c40b684fec857c6eb3ab1>:0 

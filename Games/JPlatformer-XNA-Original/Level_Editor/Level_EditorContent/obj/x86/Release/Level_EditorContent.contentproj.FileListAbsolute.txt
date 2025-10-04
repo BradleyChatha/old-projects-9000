@@ -1,0 +1,1 @@
+G:\Programming\C#\Game Dev\J-Platformer\Level_Editor\Level_EditorContent\obj\x86\Release\Level_EditorContent.contentprojResolveAssemblyReference.cache

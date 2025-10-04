@@ -1,0 +1,63 @@
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Levels\Level_1.dat
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Debug.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Large.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Wall.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Player.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Spike.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Gem.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Key.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Door.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Multi\ProjectileUp.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Multi\ShooterUp.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Multi\ProjectileDown.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Multi\ProjectileLeft.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Multi\ProjectileRight.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Multi\ShooterDown.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Multi\ShooterLeft.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\Multi\ShooterRight.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Content\BGMusic.xnb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\J-Platformer.exe.manifest
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\J-Platformer.application
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\J-Platformer.exe
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\J-Platformer.pdb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\obj\x86\Release\Microsoft.Xna.Framework.RuntimeProfile.txt
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\obj\x86\Release\J-Platformer.exe.manifest
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\obj\x86\Release\J-Platformer.application
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\obj\x86\Release\J-Platformer.exe
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\obj\x86\Release\J-Platformer.pdb
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\obj\x86\Release\J-Platformer.csprojResolveAssemblyReference.cache
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-Platformer\bin\x86\Release\Levels\Level_2.dat
+C:\Users\Brad\Dropbox\J-Platformer\Levels\Level_2.dat
+C:\Users\Brad\Dropbox\J-Platformer\Levels\Level_1.dat
+C:\Users\Brad\Dropbox\J-Platformer\Content\Debug.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Large.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Wall.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Player.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Spike.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Gem.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Key.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Door.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Multi\ProjectileUp.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Multi\ShooterUp.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Multi\ProjectileDown.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Multi\ProjectileLeft.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Multi\ProjectileRight.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Multi\ShooterDown.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Multi\ShooterLeft.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Multi\ShooterRight.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\BGMusic.xnb
+C:\Users\Brad\Dropbox\J-Platformer\J-Platformer.exe.manifest
+C:\Users\Brad\Dropbox\J-Platformer\J-Platformer.application
+C:\Users\Brad\Dropbox\J-Platformer\J-Platformer.exe
+C:\Users\Brad\Dropbox\J-Platformer\J-Platformer.pdb
+C:\Users\Brad\Dropbox\J-Platformer\Levels\Level_3.dat
+C:\Users\Brad\Dropbox\J-Platformer\Content\Sounds\Pickup.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Test.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Content\Background.xnb
+C:\Users\Brad\Dropbox\J-Platformer\Levels\Level_4.dat
+G:\Programming\C#\Game Dev\XNA\J-Platformer\J-Platformer\J-Platformer\obj\x86\Release\J-Platformer.exe
+G:\Programming\C#\Game Dev\XNA\J-Platformer\J-Platformer\J-Platformer\obj\x86\Release\J-Platformer.pdb
+G:\Programming\C#\Game Dev\XNA\J-Platformer\J-Platformer\J-Platformer\obj\x86\Release\J-Platformer.csprojResolveAssemblyReference.cache
+G:\Programming\C#\Game Dev\XNA\J-Platformer\J-Platformer\J-Platformer\obj\x86\Release\Microsoft.Xna.Framework.RuntimeProfile.txt
+G:\Programming\C#\Game Dev\XNA\J-Platformer\J-Platformer\J-Platformer\obj\x86\Release\J-Platformer.exe.manifest
+G:\Programming\C#\Game Dev\XNA\J-Platformer\J-Platformer\J-Platformer\obj\x86\Release\J-Platformer.application

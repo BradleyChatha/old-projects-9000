@@ -1,0 +1,5 @@
+Content\Textbox_Font.xnb
+Content\cn_14x.xnb
+Content\cn_10x.xnb
+Content\cn_12x.xnb
+Content\Namebox_Font.xnb

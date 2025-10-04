@@ -1,0 +1,6 @@
+Content\Debug.xnb
+Content\Wall.xnb
+Content\Player.xnb
+Content\Spike.xnb
+Content\Gem.xnb
+Content\BGMusic.xnb

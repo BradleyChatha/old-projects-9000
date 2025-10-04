@@ -1,0 +1,9 @@
+G:\Programming\C#\Game Dev\XNA\Dan Test\Dan Test\Dan Test\bin\x86\Debug\Content\Box.xnb
+G:\Programming\C#\Game Dev\XNA\Dan Test\Dan Test\Dan Test\bin\x86\Debug\Content\SpriteFont1.xnb
+G:\Programming\C#\Game Dev\XNA\Dan Test\Dan Test\Dan Test\bin\x86\Debug\Dan Test.exe
+G:\Programming\C#\Game Dev\XNA\Dan Test\Dan Test\Dan Test\bin\x86\Debug\Dan Test.pdb
+G:\Programming\C#\Game Dev\XNA\Dan Test\Dan Test\Dan Test\obj\x86\Debug\Dan Test.csprojResolveAssemblyReference.cache
+G:\Programming\C#\Game Dev\XNA\Dan Test\Dan Test\Dan Test\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+G:\Programming\C#\Game Dev\XNA\Dan Test\Dan Test\Dan Test\obj\x86\Debug\Dan Test.exe
+G:\Programming\C#\Game Dev\XNA\Dan Test\Dan Test\Dan Test\obj\x86\Debug\Dan Test.pdb
+G:\Programming\C#\Game Dev\XNA\Dan Test\Dan Test\Dan Test\bin\x86\Debug\Content\SpriteFont2.xnb

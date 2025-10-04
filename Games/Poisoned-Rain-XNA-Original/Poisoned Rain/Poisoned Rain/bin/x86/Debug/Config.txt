@@ -1,0 +1,5 @@
+setWinScore(-1) - The score that you must reach to win
+setRainCap(2000) - How many rain droplets can be on screen at once
+setPlayerSpeed(2000000) - How fast the player moves
+setRainSpawnTime(1) - How many seconds it takes for the next "rain wave" to come, this decreases every time your score is a multiple of 20
+setPowerUpTime(500000) - How many seconds the power up lasts

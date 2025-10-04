@@ -1,0 +1,7 @@
+G:\Programming\C#\Game Dev\SDL\JPlatformer Port\JPlatformer Port\obj\Debug\JPlatformer Port.csprojResolveAssemblyReference.cache
+G:\Programming\C#\Game Dev\SDL\JPlatformer Port\JPlatformer Port\bin\Debug\SDL.dll
+G:\Programming\C#\Game Dev\SDL\JPlatformer Port\JPlatformer Port\bin\Debug\JPlatformer SDL.exe.config
+G:\Programming\C#\Game Dev\SDL\JPlatformer Port\JPlatformer Port\bin\Debug\JPlatformer SDL.exe
+G:\Programming\C#\Game Dev\SDL\JPlatformer Port\JPlatformer Port\bin\Debug\JPlatformer SDL.pdb
+G:\Programming\C#\Game Dev\SDL\JPlatformer Port\JPlatformer Port\obj\Debug\JPlatformer SDL.exe
+G:\Programming\C#\Game Dev\SDL\JPlatformer Port\JPlatformer Port\obj\Debug\JPlatformer SDL.pdb

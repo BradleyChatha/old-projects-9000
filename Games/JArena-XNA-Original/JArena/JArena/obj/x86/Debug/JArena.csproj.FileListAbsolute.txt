@@ -1,0 +1,13 @@
+G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\obj\x86\Debug\JArena.csprojResolveAssemblyReference.cache
+G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\File Structures.txt
+G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\Compile.txt
+G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\JArena.exe
+G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\JArena.pdb
+G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\obj\x86\Debug\JArena.exe
+G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\obj\x86\Debug\JArena.pdb
+G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\Content\Textbox_Font.xnb
+G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\Content\cn_14x.xnb
+G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\Content\cn_10x.xnb
+G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\Content\cn_12x.xnb
+G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\Content\Namebox_Font.xnb

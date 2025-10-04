@@ -1,0 +1,10 @@
+G:\Programming\C#\Game Dev\Poisoned Rain\Poisoned Rain\Poisoned Rain\bin\x86\Debug\Content\Sprites\Player.xnb
+G:\Programming\C#\Game Dev\Poisoned Rain\Poisoned Rain\Poisoned Rain\bin\x86\Debug\Poisoned Rain.exe
+G:\Programming\C#\Game Dev\Poisoned Rain\Poisoned Rain\Poisoned Rain\bin\x86\Debug\Poisoned Rain.pdb
+G:\Programming\C#\Game Dev\Poisoned Rain\Poisoned Rain\Poisoned Rain\obj\x86\Debug\Poisoned Rain.csprojResolveAssemblyReference.cache
+G:\Programming\C#\Game Dev\Poisoned Rain\Poisoned Rain\Poisoned Rain\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+G:\Programming\C#\Game Dev\Poisoned Rain\Poisoned Rain\Poisoned Rain\obj\x86\Debug\Poisoned Rain.exe
+G:\Programming\C#\Game Dev\Poisoned Rain\Poisoned Rain\Poisoned Rain\obj\x86\Debug\Poisoned Rain.pdb
+G:\Programming\C#\Game Dev\Poisoned Rain\Poisoned Rain\Poisoned Rain\bin\x86\Debug\Content\Sprites\Rain.xnb
+G:\Programming\C#\Game Dev\Poisoned Rain\Poisoned Rain\Poisoned Rain\bin\x86\Debug\Content\Backgrounds\Background.xnb
+G:\Programming\C#\Game Dev\Poisoned Rain\Poisoned Rain\Poisoned Rain\bin\x86\Debug\Content\Font.xnb

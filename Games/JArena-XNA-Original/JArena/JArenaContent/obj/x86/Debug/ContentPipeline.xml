@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:Pipeline="Microsoft.Xna.Framework.Content.Pipeline">
+  <Asset Type="Pipeline:BuildItemCollection">
+    <Item>
+      <Source>Textbox_Font.spritefont</Source>
+      <Name>Textbox_Font</Name>
+      <Importer>FontDescriptionImporter</Importer>
+      <Processor>FontDescriptionProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\Content\Textbox_Font.xnb</Output>
+      <Time>2014-01-15T19:55:50+00:00</Time>
+    </Item>
+    <Item>
+      <Source>cn_14x.spritefont</Source>
+      <Name>cn_14x</Name>
+      <Importer>FontDescriptionImporter</Importer>
+      <Processor>FontDescriptionProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\Content\cn_14x.xnb</Output>
+      <Time>2014-01-15T21:57:16+00:00</Time>
+    </Item>
+    <Item>
+      <Source>cn_10x.spritefont</Source>
+      <Name>cn_10x</Name>
+      <Importer>FontDescriptionImporter</Importer>
+      <Processor>FontDescriptionProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\Content\cn_10x.xnb</Output>
+      <Time>2014-01-15T21:57:30+00:00</Time>
+    </Item>
+    <Item>
+      <Source>cn_12x.spritefont</Source>
+      <Name>cn_12x</Name>
+      <Importer>FontDescriptionImporter</Importer>
+      <Processor>FontDescriptionProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\Content\cn_12x.xnb</Output>
+      <Time>2014-01-15T21:57:22+00:00</Time>
+    </Item>
+    <Item>
+      <Source>Namebox_Font.spritefont</Source>
+      <Name>Namebox_Font</Name>
+      <Importer>FontDescriptionImporter</Importer>
+      <Processor>FontDescriptionProcessor</Processor>
+      <Options>None</Options>
+      <Output>G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\Content\Namebox_Font.xnb</Output>
+      <Time>2014-01-19T22:47:48+00:00</Time>
+    </Item>
+    <BuildSuccessful>true</BuildSuccessful>
+    <Settings>
+      <TargetPlatform>Windows</TargetPlatform>
+      <TargetProfile>HiDef</TargetProfile>
+      <BuildConfiguration>Debug</BuildConfiguration>
+      <CompressContent>false</CompressContent>
+      <RootDirectory>G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArenaContent\</RootDirectory>
+      <LoggerRootDirectory>G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\</LoggerRootDirectory>
+      <IntermediateDirectory>G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArenaContent\obj\x86\Debug\</IntermediateDirectory>
+      <OutputDirectory>G:\Programming\C#\Game Dev\XNA\JArena\JArena\JArena\bin\x86\Debug\Content\</OutputDirectory>
+    </Settings>
+    <Assemblies>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.XImporter.dll</Key>
+        <Value>2010-08-23T13:41:18+01:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.VideoImporters.dll</Key>
+        <Value>2010-08-23T13:41:18+01:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.TextureImporter.dll</Key>
+        <Value>2010-08-23T13:41:18+01:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.FBXImporter.dll</Key>
+        <Value>2010-08-23T13:41:18+01:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.EffectImporter.dll</Key>
+        <Value>2010-08-23T13:41:18+01:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.AudioImporters.dll</Key>
+        <Value>2010-08-23T13:41:18+01:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Windows\Microsoft.Net\assembly\GAC_32\Microsoft.Xna.Framework.Content.Pipeline\v4.0_4.0.0.0__842cf8be1de50553\Microsoft.Xna.Framework.Content.Pipeline.dll</Key>
+        <Value>2012-01-01T00:02:18.3781163+00:00</Value>
+      </Assembly>
+    </Assemblies>
+  </Asset>
+</XnaContent>

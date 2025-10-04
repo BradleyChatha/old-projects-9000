@@ -1,0 +1,4 @@
+First of all: The numbers inside the boxes is their cell, in the form "X, Y". So the cell that has "4, 0" would be, X = 4, Y = 0.
+
+Secondly, I didn't set up my Tiling as an array, since I didn't need to (You almost always want to though) so because of this, multiple cells will be highlighted, whereas in a tiling system...
+... that is held via an array(It can be 1 or 2D) the issue wouldn't occur

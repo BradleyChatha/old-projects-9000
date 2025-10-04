@@ -1,0 +1,96 @@
+.class BTJ
+
+
+.field &Answer
+
+.field $LoopVar
+
+entrypoint
+.method Main
+{
+	.stack 254
+	call COMPILER_SETUP_FIELDS
+
+	call Loop
+
+}
+
+
+.method Test
+{
+	.stack 254
+
+	ldstr "Do you like soup: "
+	output
+	pop
+
+	input
+	strfld &Answer
+	pop
+
+	// START OF IF_0
+	ldfld &Answer
+	ldstr "Yes"
+	jmpneq IF_0
+
+	ldstr "HOW DARE YOU! GUMI WILL SMITE YOU WITH ALL HER WRATH!"
+	output
+	pop
+
+.label IF_0
+
+	// START OF IF_1
+	ldfld &Answer
+	ldstr "Yes"
+	jmpeq IF_1
+
+	ldstr "Good... Good. Gumi spares you... FOR NOW!"
+	output
+	pop
+
+.label IF_1
+
+}
+
+
+.method Loop
+{
+	.stack 254
+
+.label Start_While_0
+	ldfld $LoopVar
+	ldstr "1000"
+	jmpeq End_While_0
+	pop
+	pop
+
+	ldfld $LoopVar
+	ldint 1
+	adds
+	pop
+	strfld $LoopVar
+	pop
+
+	ldfld $LoopVar
+	output
+	pop
+
+	call Start_While_0
+.label End_While_0
+
+}
+
+
+.method COMPILER_SETUP_FIELDS
+{
+	.stack 254
+
+	ldstr "NULL"
+	strfld &Answer
+
+	ldstr "0"
+	strfld $LoopVar
+
+}
+
+

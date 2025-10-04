@@ -1,0 +1,2 @@
+G:\Programming\C#\Game Dev\J-Platformer\J-Platformer\J-PlatformerContent\obj\x86\Release\J-PlatformerContent.contentprojResolveAssemblyReference.cache
+G:\Programming\C#\Game Dev\XNA\J-Platformer\J-Platformer\J-PlatformerContent\obj\x86\Release\J-PlatformerContent.contentprojResolveAssemblyReference.cache

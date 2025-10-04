@@ -1,0 +1,1 @@
+G:\Programming\C#\Game Dev\XNA\Dan Test\Dan Test\Dan TestContent\obj\x86\Debug\Dan TestContent.contentprojResolveAssemblyReference.cache

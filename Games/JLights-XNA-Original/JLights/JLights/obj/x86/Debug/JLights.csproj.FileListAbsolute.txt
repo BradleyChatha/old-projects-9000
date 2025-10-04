@@ -1,0 +1,8 @@
+G:\Programming\C#\Game Dev\JLights\JLights\JLights\bin\x86\Debug\JLights.exe
+G:\Programming\C#\Game Dev\JLights\JLights\JLights\bin\x86\Debug\JLights.pdb
+G:\Programming\C#\Game Dev\JLights\JLights\JLights\obj\x86\Debug\JLights.csprojResolveAssemblyReference.cache
+G:\Programming\C#\Game Dev\JLights\JLights\JLights\obj\x86\Debug\Microsoft.Xna.Framework.RuntimeProfile.txt
+G:\Programming\C#\Game Dev\JLights\JLights\JLights\obj\x86\Debug\JLights.exe
+G:\Programming\C#\Game Dev\JLights\JLights\JLights\obj\x86\Debug\JLights.pdb
+G:\Programming\C#\Game Dev\JLights\JLights\JLights\bin\x86\Debug\Content\Lit.xnb
+G:\Programming\C#\Game Dev\JLights\JLights\JLights\bin\x86\Debug\Content\Debug.xnb
